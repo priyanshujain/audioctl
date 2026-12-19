@@ -1,4 +1,6 @@
 {
   "version": "0.1.0",
-  "hashes": {}
+  "hashes": {
+    "aarch64-apple-darwin": "sha256-qkBsL9O5i0o86Fw1Wkmy6WQinmuK7fR1l8CeuFlWIC8="
+  }
 }
